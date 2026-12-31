@@ -1,0 +1,111 @@
+﻿Processing m5stack-cardputer (platform: espressif32; board: esp32-s3-devkitc-1; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32-s3-devkitc-1.html
+PLATFORM: Espressif 32 (6.13.0) > Espressif ESP32-S3-DevKitC-1-N8 (8 MB QD, No PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.41100.260830 (4.11.0) 
+ - tool-mkfatfs @ 2.0.1 
+ - tool-mklittlefs @ 1.203.210628 (2.3) 
+ - tool-mkspiffs @ 2.230.0 (2.30) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 37 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- M5Cardputer @ 1.2.1
+|-- WiFi @ 2.0.0
+Building in release mode
+Retrieving maximum program size .pio\build\m5stack-cardputer\firmware.elf
+Checking size .pio\build\m5stack-cardputer\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=====     ]  50.6% (used 165788 bytes from 327680 bytes)
+Flash: [===       ]  29.9% (used 1000453 bytes from 3342336 bytes)
+Configuring upload protocol...
+AVAILABLE: cmsis-dap, esp-bridge, esp-builtin, esp-prog, espota, esptool, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa
+CURRENT: upload_protocol = esptool
+Looking for upload port...
+Using manually specified: COM8
+Uploading .pio\build\m5stack-cardputer\firmware.bin
+esptool.py v4.11.0
+Serial port COM8
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded Flash 8MB (GD)
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 3c:0f:02:e8:26:84
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00003fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Flash will be erased from 0x0000e000 to 0x0000ffff...
+Flash will be erased from 0x00010000 to 0x00104fff...
+SHA digest in image updated
+Compressed 15104 bytes to 10430...
+Writing at 0x00000000... (100 %)
+Wrote 15104 bytes (10430 compressed) at 0x00000000 in 0.3 seconds (effective 424.0 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 146...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.1 seconds (effective 245.9 kbit/s)...
+Hash of data verified.
+Compressed 8192 bytes to 47...
+Writing at 0x0000e000... (100 %)
+Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (effective 474.7 kbit/s)...
+Hash of data verified.
+Compressed 1000816 bytes to 634506...
+Writing at 0x00010000... (2 %)
+Writing at 0x00017d33... (5 %)
+Writing at 0x00023ce0... (7 %)
+Writing at 0x0002f5ec... (10 %)
+Writing at 0x00042508... (12 %)
+Writing at 0x00049a50... (15 %)
+Writing at 0x0004f2fa... (17 %)
+Writing at 0x00054d07... (20 %)
+Writing at 0x0005a3a7... (23 %)
+Writing at 0x0005fb66... (25 %)
+Writing at 0x00065404... (28 %)
+Writing at 0x0006a8c5... (30 %)
+Writing at 0x0007041b... (33 %)
+Writing at 0x00075d6e... (35 %)
+Writing at 0x0007b327... (38 %)
+Writing at 0x0008096a... (41 %)
+Writing at 0x00085c43... (43 %)
+Writing at 0x0008af45... (46 %)
+Writing at 0x0008fe44... (48 %)
+Writing at 0x00095071... (51 %)
+Writing at 0x00099f30... (53 %)
+Writing at 0x0009f11c... (56 %)
+Writing at 0x000a40c1... (58 %)
+Writing at 0x000a9a21... (61 %)
+Writing at 0x000aef8a... (64 %)
+Writing at 0x000b3d91... (66 %)
+Writing at 0x000b8ee5... (69 %)
+Writing at 0x000bde30... (71 %)
+Writing at 0x000c3373... (74 %)
+Writing at 0x000c880e... (76 %)
+Writing at 0x000ce17c... (79 %)
+Writing at 0x000d39d2... (82 %)
+Writing at 0x000d9288... (84 %)
+Writing at 0x000de22d... (87 %)
+Writing at 0x000e39d9... (89 %)
+Writing at 0x000ebe33... (92 %)
+Writing at 0x000f4b97... (94 %)
+Writing at 0x000fa835... (97 %)
+Writing at 0x000fffff... (100 %)
+Wrote 1000816 bytes (634506 compressed) at 0x00010000 in 7.6 seconds (effective 1058.7 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+========================= [SUCCESS] Took 30.00 seconds =========================
